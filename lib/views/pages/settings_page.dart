@@ -124,6 +124,8 @@ class _SettingsPageState extends State<SettingsPage> {
                 },
                 child: Text('Open Snackbar'),
               ),
+              Divider(color: Colors.teal, thickness: 5.0, endIndent: 50.0),
+              Container(height: 50.0, child: VerticalDivider()),
               ElevatedButton(
                 onPressed: () {
                   showDialog(
@@ -134,9 +136,7 @@ class _SettingsPageState extends State<SettingsPage> {
                         content: Text('Alert Content'),
                         actions: [
                           TextButton(
-                            onPressed: () {
-                              Navigator.pop(context);
-                            },
+                            onPressed: () => Navigator.pop(context),
                             child: Text('Close'),
                           ),
                         ],
