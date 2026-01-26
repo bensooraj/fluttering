@@ -18,7 +18,7 @@ class _SettingsPageState extends State<SettingsPage> {
     return Scaffold(
       appBar: AppBar(
         title: Text('Settings'),
-        automaticallyImplyLeading: false,
+        // automaticallyImplyLeading: false,
         leading: BackButton(onPressed: () => Navigator.pop(context)),
       ),
       body: SingleChildScrollView(
