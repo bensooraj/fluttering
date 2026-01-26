@@ -113,9 +113,16 @@ class _SettingsPageState extends State<SettingsPage> {
                 child: Text('Elevated Button'),
               ),
               ElevatedButton(
-                onPressed: () {},
-                // style: ElevatedButton.styleFrom(backgroundColor: Colors.teal),
-                child: Text('Elevated Button'),
+                onPressed: () {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      duration: Duration(seconds: 3),
+                      behavior: SnackBarBehavior.floating,
+                      content: Text('Snackbar Widget in Action'),
+                    ),
+                  );
+                },
+                child: Text('Open Snaclkbar'),
               ),
               FilledButton(
                 onPressed: () {},
