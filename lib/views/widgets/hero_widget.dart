@@ -9,7 +9,11 @@ class HeroWidget extends StatelessWidget {
       tag: 'hero1',
       child: ClipRRect(
         borderRadius: BorderRadiusGeometry.circular(20.0),
-        child: Image.asset('assets/images/pinecone.jpg'),
+        child: Image.asset(
+          'assets/images/pinecone.jpg',
+          color: Colors.teal,
+          colorBlendMode: BlendMode.modulate,
+        ),
       ),
     );
   }
