@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:her_app/data/notifiers.dart';
-import 'package:her_app/views/widget_tree.dart';
+import 'package:her_app/views/pages/welcome_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -39,7 +39,7 @@ class _MyAppPageState extends State<MyAppPage> {
               brightness: isDarkMode ? Brightness.dark : Brightness.light,
             ),
           ),
-          home: WidgetTree(),
+          home: WelcomePage(),
         );
       },
     );
