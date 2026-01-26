@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:her_app/data/notifiers.dart';
 import 'package:her_app/views/pages/home_page.dart';
+import 'package:her_app/views/pages/profile_page.dart';
 import 'package:her_app/views/pages/settings_page.dart';
 import 'package:her_app/views/widgets/navbar_widget.dart';
 
 String title = 'Her App';
 
-List<Widget> pages = [HomePage(), SettingsPage()];
+List<Widget> pages = [HomePage(), ProfilePage()];
 
 class WidgetTree extends StatelessWidget {
   const WidgetTree({super.key});
@@ -33,6 +34,19 @@ class WidgetTree extends StatelessWidget {
                 }
               },
             ),
+          ),
+          IconButton(
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) {
+                    return SettingsPage();
+                  },
+                ),
+              );
+            },
+            icon: Icon(Icons.settings),
           ),
         ],
         // backgroundColor: Colors.teal,
