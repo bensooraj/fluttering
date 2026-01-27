@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:her_app/views/widget_tree.dart';
+import 'package:her_app/views/pages/login_page.dart';
 import 'package:lottie/lottie.dart';
 // import 'package:her_app/views/widgets/hero_widget.dart';
 
@@ -33,7 +33,7 @@ class WelcomePage extends StatelessWidget {
                   context,
                   MaterialPageRoute(
                     builder: (context) {
-                      return WidgetTree();
+                      return LoginPage();
                     },
                   ),
                 );
@@ -49,7 +49,7 @@ class WelcomePage extends StatelessWidget {
                   context,
                   MaterialPageRoute(
                     builder: (context) {
-                      return WidgetTree();
+                      return LoginPage();
                     },
                   ),
                 );
