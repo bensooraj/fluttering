@@ -9,29 +9,34 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.all(20.0),
-      child: Column(
-        children: [
-          HeroWidget(title: 'Home'),
-          Container(
-            width: double.infinity,
-            padding: const EdgeInsets.symmetric(vertical: 20.0),
-            child: Card(
-              child: Padding(
-                padding: EdgeInsets.all(20.0),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text('Basic Card Layout', style: KTextStyle.titleTealText),
-                    Text(
-                      'Basic Card Layout Description',
-                      style: KTextStyle.descriptionText,
-                    ),
-                  ],
+      child: SingleChildScrollView(
+        child: Column(
+          children: [
+            HeroWidget(title: 'Home'),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(vertical: 20.0),
+              child: Card(
+                child: Padding(
+                  padding: EdgeInsets.all(20.0),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'Basic Card Layout',
+                        style: KTextStyle.titleTealText,
+                      ),
+                      Text(
+                        'Basic Card Layout Description',
+                        style: KTextStyle.descriptionText,
+                      ),
+                    ],
+                  ),
                 ),
               ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
