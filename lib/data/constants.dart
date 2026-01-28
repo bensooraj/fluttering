@@ -12,3 +12,12 @@ class KTextStyle {
   );
   static const TextStyle descriptionText = TextStyle(fontSize: 16.0);
 }
+
+class KCardList {
+  static const List<String> cardList = [
+    'Basic Layout',
+    'Key Concepts',
+    'Clean UI',
+    'Fix Bugs',
+  ];
+}
