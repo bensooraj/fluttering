@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:her_app/data/constants.dart';
 import 'package:her_app/data/notifiers.dart';
 import 'package:her_app/views/pages/welcome_page.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   runApp(const MyApp());
@@ -25,7 +27,18 @@ class MyAppPage extends StatefulWidget {
 }
 
 class _MyAppPageState extends State<MyAppPage> {
-  // int _currentIndex = 0;
+  @override
+  void initState() {
+    initDarkMode();
+    super.initState();
+  }
+
+  void initDarkMode() async {
+    final SharedPreferences prefs = await SharedPreferences.getInstance();
+    final bool? isDarkMode = prefs.getBool(KConstants.isDarkModeKey);
+    isDarkModeNotifier.value = isDarkMode ?? false;
+  }
+
   @override
   Widget build(BuildContext context) {
     return ValueListenableBuilder(
