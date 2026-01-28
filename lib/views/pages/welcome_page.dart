@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:her_app/views/pages/login_page.dart';
+import 'package:her_app/views/pages/onboarding_page.dart';
 import 'package:lottie/lottie.dart';
 // import 'package:her_app/views/widgets/hero_widget.dart';
 
@@ -17,7 +18,7 @@ class WelcomePage extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 // HeroWidget(),
-                Lottie.asset('assets/lotties/home.json'),
+                Lottie.asset('assets/lotties/home.json', height: 400.0),
                 FittedBox(
                   child: Text(
                     'Hercules App',
@@ -35,7 +36,7 @@ class WelcomePage extends StatelessWidget {
                       context,
                       MaterialPageRoute(
                         builder: (context) {
-                          return LoginPage(title: 'Get Started');
+                          return OnboardingPage();
                         },
                       ),
                     );
@@ -51,7 +52,7 @@ class WelcomePage extends StatelessWidget {
                       context,
                       MaterialPageRoute(
                         builder: (context) {
-                          return LoginPage(title: 'Login');
+                          return LoginPage(title: 'Get Started');
                         },
                       ),
                     );
