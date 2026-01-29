@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:her_app/data/constants.dart';
-import 'package:her_app/views/pages/onboarding_page.dart';
+import 'package:her_app/views/pages/course_page.dart';
 import 'package:her_app/views/widgets/container_widget.dart';
 import 'package:her_app/views/widgets/hero_widget.dart';
 
@@ -16,7 +16,7 @@ class HomePage extends StatelessWidget {
         child: SingleChildScrollView(
           child: Column(
             children: [
-              HeroWidget(title: 'Course Page', nextPage: OnboardingPage()),
+              HeroWidget(title: 'Course Page', nextPage: CoursePage()),
               Column(
                 children: List.generate(3, (index) {
                   return ContainerWidget(

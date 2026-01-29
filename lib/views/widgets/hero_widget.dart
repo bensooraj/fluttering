@@ -19,8 +19,6 @@ class HeroWidget extends StatelessWidget {
               },
             ),
           );
-        } else {
-          return null;
         }
       },
       child: Stack(

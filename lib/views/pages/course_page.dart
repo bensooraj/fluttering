@@ -7,11 +7,14 @@ class CoursePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 20.0),
-      child: SingleChildScrollView(
-        child: Column(
-          children: [HeroWidget(title: 'Course ', nextPage: OnboardingPage())],
+    return Scaffold(
+      appBar: AppBar(),
+      body: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 20.0),
+        child: SingleChildScrollView(
+          child: Column(
+            children: [HeroWidget(title: 'Course', nextPage: OnboardingPage())],
+          ),
         ),
       ),
     );
