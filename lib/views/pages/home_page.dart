@@ -16,7 +16,9 @@ class HomePage extends StatelessWidget {
         child: SingleChildScrollView(
           child: Column(
             children: [
+              SizedBox(height: 10.0),
               HeroWidget(title: 'Course Page', nextPage: CoursePage()),
+              SizedBox(height: 10.0),
               Column(
                 children: List.generate(3, (index) {
                   return ContainerWidget(
